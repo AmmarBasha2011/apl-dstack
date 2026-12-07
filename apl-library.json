@@ -1,0 +1,20 @@
+{
+  "name": "dstack",
+  "package": "dstack",
+  "version": "1.0.0",
+  "title": "مكتبة dstack — مكتبة dstack للغة APL للغة APL",
+  "description": "مكتبة dstack للغة APL. كلمات عربية للغة APL تلف حزمة dstack.",
+  "entry": "dstack_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dstack"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dstack"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dstack"
+}
