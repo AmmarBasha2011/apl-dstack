@@ -3,7 +3,7 @@
  "package": "dstack",
  "version": "1.0.0",
  "title": "مكتبة dstack للغة APL",
- "description": "مكتبة dstack للغة APL. كلمات عربية للغة APL تلف حزمة dstack.",
+ "description": "تشغيل أحمال الذكاء الاصطناعي على السحابة بأسماء عربية: عميل الواجهة ورموز الوصول.",
  "entry": "dstack_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
